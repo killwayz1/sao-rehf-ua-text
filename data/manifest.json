@@ -1,0 +1,45 @@
+{
+  "schema": "sahf-ua-manifest/v1",
+  "version": "1.0.0",
+  "msg": {
+    "rel": "usa/common/msg/localize_msg.dat",
+    "overrides": "msg_overrides.jsonl",
+    "overrides_count": 27074,
+    "expected_orig_sha256": "b6f44eb87cd2f93f2708f273c61277c9cf1434a328e254e993f6f67f3da2e730",
+    "expected_orig_size": 1164532,
+    "expected_new_sha256": "287045fa9d46a94f0b13eda2e686b2ee25dc8fd081759e517e0ae4747fafa678",
+    "expected_new_size": 1705660
+  },
+  "scripts": {
+    "rel_dir": "usa/common/script/script",
+    "overrides": "scripts_overrides.jsonl",
+    "overrides_count": 47125,
+    "overrides_scripts": 3058,
+    "expected_count": 3799,
+    "expected_count_with_def": 3800,
+    "expected_orig_aggregate": "9d3a9f7d7743b3255ee65730ff0da15d1451b2fbc952f749af1e131d570ccf5f",
+    "expected_new_aggregate": "3a80296f8ff4b35c9cddd2851057a110b665fb9b26881a267be36db9166d180e"
+  },
+  "fonts": {
+    "rel_dir": "data/D3D11/font",
+    "names": [
+      "font00_jpn.fgen.phyre",
+      "font00_usa.fgen.phyre",
+      "font01.fgen.phyre"
+    ],
+    "pack": "font_pack.json",
+    "expected_new_sha256": "75dbe3b644957139bcf588a45117d81634843db40548724e7ec5e0510d9d406a",
+    "ttf": "font/Exo2-SemiBold.ttf",
+    "ofl": "font/OFL.txt"
+  },
+  "ui": {
+    "manifest": "ui_manifest.json",
+    "dir": "ui_deltas",
+    "count": 26
+  },
+  "movies": {
+    "manifest": "movies_manifest.json",
+    "dir": "movies",
+    "count": 12
+  }
+}

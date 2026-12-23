@@ -1,0 +1,5 @@
+*.exe binary
+*.bin binary
+*.sahfsub binary
+*.jsonl text eol=lf
+*.json text eol=lf

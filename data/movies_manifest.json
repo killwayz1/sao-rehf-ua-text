@@ -1,0 +1,138 @@
+{
+  "schema": "sahf-ua-movie-subtitles/v1",
+  "count": 12,
+  "entries": [
+    {
+      "rel": "data/D3D11/movie/mv04.usm",
+      "size": 208044480,
+      "orig_sha256": "4e93b9d71c0d26e75f46b871fecaa32ce753bb66e4ad507db4f35feee55d4018",
+      "new_sha256": "e57d1bbc3b426e7b906ede4434b0b92e197f441d77bb9309e9f78931faacc9b4",
+      "new_size": 208044480,
+      "patch": "mv04.sahfsub",
+      "patch_sha256": "096b8a4e42af4eee47d098aeef4914fdb17c45f0d021972c6d340ec1808ab92a",
+      "change_count": 25,
+      "subtitle_packet_count": 50
+    },
+    {
+      "rel": "data/D3D11/movie/mv05.usm",
+      "size": 438451552,
+      "orig_sha256": "a8f09fe69c564d26fbd2f44f021d017807b76e43ccab896e7a80a440c89deec2",
+      "new_sha256": "18ecd5d76fdc9a0be28c353a3e1fa2670aaf241f6c1c818f4040745a1f66238c",
+      "new_size": 438451552,
+      "patch": "mv05.sahfsub",
+      "patch_sha256": "0cc67486f9f0d9ca60a20da54508455a8b789caeb5a4c25e554b17dd7dc2689f",
+      "change_count": 4,
+      "subtitle_packet_count": 8
+    },
+    {
+      "rel": "data/D3D11/movie/mv06.usm",
+      "size": 131200864,
+      "orig_sha256": "1afea3b889adcc36f6da96f533d767fcbdb85dde387027f52f45389db90c4db3",
+      "new_sha256": "40d80e868630b2e1e8e3ab833d4733413e05f81f2fd6acde351587ce2452823c",
+      "new_size": 131200864,
+      "patch": "mv06.sahfsub",
+      "patch_sha256": "41301f970959baebe402e1e04d139385fbf9b36af8e7a302e0ebb5943007b4fe",
+      "change_count": 3,
+      "subtitle_packet_count": 6
+    },
+    {
+      "rel": "data/D3D11/movie/mv07.usm",
+      "size": 124132224,
+      "orig_sha256": "893dd1c3b90c57a0b429fd8fb44d730141f49be998b2d97f4df863a08660c1f6",
+      "new_sha256": "561a72a24391b610c0ca1ac996edc5fd8af2bf97403e9401edc9b8faad9ab1e7",
+      "new_size": 124132224,
+      "patch": "mv07.sahfsub",
+      "patch_sha256": "ec2d4309a245341efa48a101dea96fcae0375fa833703beaa22cdb8cd621ce89",
+      "change_count": 1,
+      "subtitle_packet_count": 2
+    },
+    {
+      "rel": "data/D3D11/movie/mv08.usm",
+      "size": 149794272,
+      "orig_sha256": "3127cee83cdb2a07d5f55407676db2232eea01eb7cb081ee3357690e73550a63",
+      "new_sha256": "5147f4886b749529d2b86edd013d6e01f76effc0829a4773c6cc74b427e84498",
+      "new_size": 149794272,
+      "patch": "mv08.sahfsub",
+      "patch_sha256": "61933b54e491a73a06bc1bd45c54d791ff61309a216bd83fbdca0b9652c2a4da",
+      "change_count": 5,
+      "subtitle_packet_count": 10
+    },
+    {
+      "rel": "data/D3D11/movie/mv10.usm",
+      "size": 96831136,
+      "orig_sha256": "207ff0ca1170806bb5ce7d4d284c6bcf5e97f6575feb520a4d324421be8148ea",
+      "new_sha256": "0fa036f37dacb00f9ae13feb4aa961236300850f749795e9812ef2c5a46d7a7f",
+      "new_size": 96831136,
+      "patch": "mv10.sahfsub",
+      "patch_sha256": "a709631070d58c57e8aadf356158936bc90f2a460dfbcb6f66fbc875da14f86f",
+      "change_count": 2,
+      "subtitle_packet_count": 4
+    },
+    {
+      "rel": "data/D3D11/movie/mv14.usm",
+      "size": 54804224,
+      "orig_sha256": "4a45e2607b226d75a81f41bb2f6a498a1a8ea9c5620771002f1b8235d58d9d82",
+      "new_sha256": "98ddb6ab1e5842403be13ea9a7d3ac467b9b69a78f72027bb97b36465d44decb",
+      "new_size": 54804224,
+      "patch": "mv14.sahfsub",
+      "patch_sha256": "a7ee5330b78770ff3694db77fd4c5e7d7194841219be6070f0b028aac98deec0",
+      "change_count": 2,
+      "subtitle_packet_count": 4
+    },
+    {
+      "rel": "data/D3D11/movie/mv15.usm",
+      "size": 22121472,
+      "orig_sha256": "504ab0556a90abb3f7da4dfc1f51cff77800df57dd94b717678a35fe51fb7b7f",
+      "new_sha256": "be42eb8e1b656b3f207896d7e147a111aca002b5e495b22610fa302912f12dd5",
+      "new_size": 22121472,
+      "patch": "mv15.sahfsub",
+      "patch_sha256": "9fc1c552b48fb4b9e9d4b553a602efdad3adac3e630c7365cf8286c5da367c9c",
+      "change_count": 2,
+      "subtitle_packet_count": 2
+    },
+    {
+      "rel": "data/D3D11/movie/mv20.usm",
+      "size": 425549280,
+      "orig_sha256": "54af26f039df2b319349c075109d5ed1bd5149eb5697681825df63d5d1d43ae7",
+      "new_sha256": "c7619511d2b5f79554bebf7faeadd794c359a5ca15901f72018154cb76c5dbe4",
+      "new_size": 425549280,
+      "patch": "mv20.sahfsub",
+      "patch_sha256": "e3231e5cf5980e3df663ff2ad72259d25494eebf6f2eb55e0cbd8c6de4ea63e8",
+      "change_count": 3,
+      "subtitle_packet_count": 6
+    },
+    {
+      "rel": "data/D3D11/movie/mv21.usm",
+      "size": 460485536,
+      "orig_sha256": "c7f0fb407942a86df6be5369a8a1e0f37e89ee82581b3e224b71e8a8b34febd7",
+      "new_sha256": "c7347c317294e8c44ec98a0a78de8b210ef11fb8ed38632fd1505bb28787ee04",
+      "new_size": 460485536,
+      "patch": "mv21.sahfsub",
+      "patch_sha256": "f99d5e6ced416187427f9dedbada903a593e32bc41e299ae21b75e43a5020736",
+      "change_count": 21,
+      "subtitle_packet_count": 42
+    },
+    {
+      "rel": "data/D3D11/movie/mv22.usm",
+      "size": 132958752,
+      "orig_sha256": "2eaf2f9078e982a870b3a1b9a3621661392e0992b72c04b4f1017c8e9aea93c0",
+      "new_sha256": "8b0bd251f84a49a2b8ce74e4e5286d6a84f16b3e9140771766a37d3f98bcc747",
+      "new_size": 132958752,
+      "patch": "mv22.sahfsub",
+      "patch_sha256": "8d66c4954fae3c844c0c194d9caa8f1d0d7d6c221858a09714a4bd8c71f894e2",
+      "change_count": 3,
+      "subtitle_packet_count": 6
+    },
+    {
+      "rel": "data/D3D11/movie/mv23.usm",
+      "size": 185539904,
+      "orig_sha256": "687fec61741bbc00757a1c3f4fc57a1811142a2bc8bc3a78236d40c039a6c339",
+      "new_sha256": "d6f217f05776908339732ad0822e5a0ec2308d3e9da261a5da5d5d6234efad8f",
+      "new_size": 185539904,
+      "patch": "mv23.sahfsub",
+      "patch_sha256": "6f07635ef1535e69985cf0dd67317e1fb86a40fcb85d91a236b2a3779ef04665",
+      "change_count": 10,
+      "subtitle_packet_count": 20
+    }
+  ]
+}
