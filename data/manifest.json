@@ -18,7 +18,10 @@
     "expected_count": 3799,
     "expected_count_with_def": 3800,
     "expected_orig_aggregate": "9d3a9f7d7743b3255ee65730ff0da15d1451b2fbc952f749af1e131d570ccf5f",
-    "expected_new_aggregate": "3a80296f8ff4b35c9cddd2851057a110b665fb9b26881a267be36db9166d180e"
+    "expected_new_aggregate": "3a80296f8ff4b35c9cddd2851057a110b665fb9b26881a267be36db9166d180e",
+    "def_overrides": "def_overrides.json",
+    "expected_def_orig_sha256": "93a4d34a6674044d1866b9aa66ef162a0c13bc3b6e5dbd3a015095956072a882",
+    "expected_def_new_sha256": "5ba3c28066c4739c7badd864fc171826931f5e05ec76002b6a7f510610c026d1"
   },
   "fonts": {
     "rel_dir": "data/D3D11/font",
