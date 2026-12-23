@@ -1,14 +1,14 @@
 {
   "schema": "sahf-ua-manifest/v1",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "msg": {
     "rel": "usa/common/msg/localize_msg.dat",
     "overrides": "msg_overrides.jsonl",
     "overrides_count": 27074,
     "expected_orig_sha256": "b6f44eb87cd2f93f2708f273c61277c9cf1434a328e254e993f6f67f3da2e730",
     "expected_orig_size": 1164532,
-    "expected_new_sha256": "ab7c1493b01f9bdce8727092b9767b8bf1c6188a10c0e7be03f7ec1b1f17867a",
-    "expected_new_size": 1668272
+    "expected_new_sha256": "9df25df3c793fed2f474ffeed50e5619c8257d6f82a0f43f1c8efb7d9a7bf320",
+    "expected_new_size": 1668236
   },
   "scripts": {
     "rel_dir": "usa/common/script/script",
