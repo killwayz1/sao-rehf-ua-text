@@ -1,14 +1,14 @@
 {
   "schema": "sahf-ua-manifest/v1",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "msg": {
     "rel": "usa/common/msg/localize_msg.dat",
     "overrides": "msg_overrides.jsonl",
     "overrides_count": 27074,
     "expected_orig_sha256": "b6f44eb87cd2f93f2708f273c61277c9cf1434a328e254e993f6f67f3da2e730",
     "expected_orig_size": 1164532,
-    "expected_new_sha256": "9df25df3c793fed2f474ffeed50e5619c8257d6f82a0f43f1c8efb7d9a7bf320",
-    "expected_new_size": 1668236
+    "expected_new_sha256": "95d0d023b522e0668a468d4cbced093ea3595dd61ec8f97459088f8b71883ae4",
+    "expected_new_size": 1664484
   },
   "scripts": {
     "rel_dir": "usa/common/script/script",
@@ -18,7 +18,7 @@
     "expected_count": 3799,
     "expected_count_with_def": 3800,
     "expected_orig_aggregate": "9d3a9f7d7743b3255ee65730ff0da15d1451b2fbc952f749af1e131d570ccf5f",
-    "expected_new_aggregate": "3a80296f8ff4b35c9cddd2851057a110b665fb9b26881a267be36db9166d180e",
+    "expected_new_aggregate": "c1a04065bcf5fd55e84c4787c499e6cba4f966846d28852c0d99f08530d28449",
     "def_overrides": "def_overrides.json",
     "expected_def_orig_sha256": "93a4d34a6674044d1866b9aa66ef162a0c13bc3b6e5dbd3a015095956072a882",
     "expected_def_new_sha256": "5ba3c28066c4739c7badd864fc171826931f5e05ec76002b6a7f510610c026d1"
@@ -31,18 +31,25 @@
       "font01.fgen.phyre"
     ],
     "pack": "font_pack.json",
-    "expected_new_sha256": "75dbe3b644957139bcf588a45117d81634843db40548724e7ec5e0510d9d406a",
+    "expected_new_sha256": "19e8cf0003eb53b9e3ce8f87a6eb007f52c8221db7594af973b7b29ba755c63f",
     "ttf": "font/Exo2-SemiBold.ttf",
     "ofl": "font/OFL.txt"
   },
   "ui": {
     "manifest": "ui_manifest.json",
     "dir": "ui_deltas",
-    "count": 26
+    "count": 30,
+    "msg_overrides": "msg_modern.jsonl",
+    "expected_msg_sha256": "7d2df5efe949ce0410b12641fa6f35a36c52b3e769b850b15a1d617ef9abdf00"
   },
   "movies": {
     "manifest": "movies_manifest.json",
     "dir": "movies",
     "count": 12
+  },
+  "ui_classic": {
+    "manifest": "ui_classic_manifest.json",
+    "dir": "ui_deltas_classic",
+    "count": 25
   }
 }
