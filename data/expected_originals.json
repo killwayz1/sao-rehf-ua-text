@@ -15248,7 +15248,7 @@
     "usa/D3D11/sys/sys": {
       "size": 37822912,
       "orig_sha256": "42063c02309644c456d61d394ad8f61d533186efd6df0c72c03340fabb36fd8e",
-      "new_sha256": "26dbc3ec3a05a90b3211cf7c73b12a00c3b057442a1f85d2fcfd42a43063ca3d"
+      "new_sha256": "d8a6f1cc264ce921f4410d72cb867ecb02f59900834d2ba027ffdc59a8ecf5c4"
     },
     "usa/D3D11/ui/acteffs": {
       "size": 203072,

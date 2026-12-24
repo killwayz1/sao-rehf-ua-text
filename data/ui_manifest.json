@@ -43,12 +43,12 @@
       "size": 37822912,
       "new_size": 37822912,
       "orig_sha256": "42063c02309644c456d61d394ad8f61d533186efd6df0c72c03340fabb36fd8e",
-      "new_sha256": "26dbc3ec3a05a90b3211cf7c73b12a00c3b057442a1f85d2fcfd42a43063ca3d",
+      "new_sha256": "d8a6f1cc264ce921f4410d72cb867ecb02f59900834d2ba027ffdc59a8ecf5c4",
       "delta": "d04.bin",
-      "delta_sha256": "6ac80eb2c7ab921592bd1f8fda4121790d99230ee792051413273d4013257631",
-      "delta_size": 701634,
-      "delta_ranges": 65834,
-      "delta_changed_bytes": 7024169
+      "delta_sha256": "2796d45786dd54699c849fd89f20090581f14cc90f38df4949e5b94798bec406",
+      "delta_size": 701445,
+      "delta_ranges": 65818,
+      "delta_changed_bytes": 7023616
     },
     {
       "rel": "usa/D3D11/ui/acteffs",
