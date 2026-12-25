@@ -13,7 +13,7 @@
 
 ### [⬇️ Завантажити переклад](https://github.com/killwayz1/sao-rehf-ua-text/releases/latest)
 
-[Порівняння](#-було-й-стало) · [Два вигляди](#-два-вигляди-на-вибір) · [Встановлення](#-як-встановити) · [Скриншоти](#-скриншоти) · [Якщо щось не так](#-якщо-щось-не-так)
+[Інтерфейс](#-інтерфейс-на-вибір) · [Порівняння](#-було-й-стало) · [Встановлення](#-як-встановити) · [Скриншоти](#-скриншоти) · [Якщо щось не так](#-якщо-щось-не-так)
 
 </div>
 
@@ -27,14 +27,25 @@
 | 💬 **47 000+** | рядків сюжету й діалогів |
 | 🎬 **12** | роликів із перекладеними субтитрами |
 | 🖼️ | перемальовані написи на кнопках, вкладках і плашках |
-| 🔤 | свій шрифт з усіма українськими літерами |
-| 🎨 | новий інтерфейс або оригінальний сірий, обидва українською |
+| 🔤 | шрифт меню й заголовків спеціально розроблений для перекладу під оригінальний вигляд гри: латиниця й цифри рідні, а українські літери домальовані в тому ж стилі |
+| 🎨 | рідний інтерфейс гри, тільки українською |
 
 Озвучка лишилась оригінальна. Відомий виліт на місіях виправлений.
 
+## 🎨 Інтерфейс на вибір
+
+Під час встановлення інсталятор запитає, який інтерфейс поставити:
+
+- **Оригінальний покращений** (стоїть за замовчуванням): ті самі сірі вікна, що й в англійській версії, з українськими написами та новим вузьким шрифтом.
+- **Альтернативний**: світлі вікна та більші написи. [Його скриншоти нижче](#-альтернативний-інтерфейс).
+
+<p align="center"><img src="screenshots/installer_look.jpg" width="720" alt="Вибір інтерфейсу в інсталяторі"></p>
+
+Переклад є в обох, змінити вибір можна будь-коли.
+
 ## 🔁 Було й стало
 
-Англійський оригінал та наш переклад у новому інтерфейсі.
+Англійський оригінал та український переклад в оригінальному покращеному інтерфейсі.
 
 ### Головне меню
 
@@ -94,54 +105,23 @@
 
 ![Навичка та її рівень](screenshots/compare/skills_zoom.jpg)
 
-![Основні навички](screenshots/compare/friends_zoom.jpg)
+![Список друзів](screenshots/compare/friends_zoom.jpg)
 
-![Розподіл сили](screenshots/compare/floor_zoom.jpg)
+![Номер поверху](screenshots/compare/floor_zoom.jpg)
 
 </details>
-
-## 🎨 Два вигляди на вибір
-
-Інсталятор запитає, який інтерфейс поставити. Переклад є в обох, змінити вибір можна будь-коли.
-
-<table>
-<tr>
-<th width="50%">Оригінальний</th>
-<th width="50%">Новий</th>
-</tr>
-<tr>
-<td>Сірі вікна, як в англійській версії гри</td>
-<td>Світлі вікна та більші написи</td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/look/classic_menu.jpg" width="36%" alt="Оригінальний вигляд: меню"> <img src="screenshots/look/classic_status.jpg" width="60%" alt="Оригінальний вигляд: статус"></td>
-<td align="center"><img src="screenshots/look/modern_menu.jpg" width="36%" alt="Новий вигляд: меню"> <img src="screenshots/look/modern_status.jpg" width="60%" alt="Новий вигляд: статус"></td>
-</tr>
-</table>
-
-> [!NOTE]
-> В оригінальному вигляді кілька рідкісних кнопок (CLOSE, OPEN, USE) і напис «Congratulations!!» лишаються англійською, а значки кнопок такі, як у грі.
 
 ## 📦 Як встановити
 
 > [!IMPORTANT]
 > У грі має бути вибрана **англійська** мова: переклад стає замість неї. Перед встановленням закрийте гру.
 
-1. Скачайте `SAOHF_UA_Localization_v1.1.1.exe` зі [сторінки релізу](https://github.com/killwayz1/sao-rehf-ua-text/releases/latest) і запустіть.
+1. Скачайте `SAOHF_UA_Localization_v1.1.2.exe` зі [сторінки релізу](https://github.com/killwayz1/sao-rehf-ua-text/releases/latest) і запустіть.
 2. **Папка з грою.** Інсталятор шукає її сам. Якщо не знайшов, вкажіть `SAOHF.exe`.
-3. **Вигляд інтерфейсу.** Новий або оригінальний.
+3. **Інтерфейс.** Оригінальний покращений (уже вибраний) або альтернативний.
 4. **Додаткові виправлення** (за бажанням) і кнопка «Встановити переклад». Це займе кілька хвилин.
 
-<table>
-<tr>
-<td width="50%"><img src="screenshots/installer_look.jpg" alt="Вибір вигляду інтерфейсу"></td>
-<td width="50%"><img src="screenshots/install_progress.png" alt="Встановлення перекладу"></td>
-</tr>
-<tr>
-<td align="center">Вибір вигляду</td>
-<td align="center">Встановлення</td>
-</tr>
-</table>
+<p align="center"><img src="screenshots/install_progress.png" width="560" alt="Встановлення перекладу"></p>
 
 > [!TIP]
 > Windows може показати синє вікно SmartScreen, бо в інсталятора немає цифрового підпису. Натисніть **«Докладніше»**, потім **«Виконати в будь-якому разі»**. Контрольна сума файлу є на сторінці релізу.
@@ -172,7 +152,72 @@
 
 ## 📸 Скриншоти
 
-Кадри з гри з новим інтерфейсом.
+| | |
+|:-:|:-:|
+| ![Титульний екран](screenshots/original/title.jpg) | ![Катсцена](screenshots/cutscene.jpg) |
+| ![Діалог](screenshots/original/dialog.jpg) | ![Бій](screenshots/original/battle.jpg) |
+
+## 🪟 Альтернативний інтерфейс
+
+Це другий варіант з інсталятора, не основний.
+
+<details>
+<summary><b>Показати скриншоти альтернативного інтерфейсу</b></summary>
+<br>
+
+### Головне меню
+
+<p align="center"><img src="screenshots/compare_alt/menu.jpg" width="640" alt="Головне меню: англійською та українською"></p>
+
+### Статус персонажа
+
+<p align="center"><img src="screenshots/compare_alt/status.jpg" alt="Статус персонажа: англійською та українською"></p>
+
+### Предмети
+
+<p align="center"><img src="screenshots/compare_alt/items.jpg" alt="Список предметів: англійською та українською"></p>
+
+### Оснащення
+
+![Оснащення: англійською та українською](screenshots/compare_alt/equipment.jpg)
+
+### Дерево навичок
+
+![Дерево навичок: англійською та українською](screenshots/compare_alt/skills.jpg)
+
+### 👥 Друзі й дані про поверх
+
+![Друзі: англійською та українською](screenshots/compare_alt/friends.jpg)
+
+![Дані про поверх: англійською та українською](screenshots/compare_alt/floor.jpg)
+
+### ⚔️ Бойовий інтерфейс
+
+![HP](screenshots/compare_alt/hud_hp.jpg)
+
+![СП](screenshots/compare_alt/hud_sp.jpg)
+
+![BURST і ризик](screenshots/compare_alt/hud_burst.jpg)
+
+![Напарниця](screenshots/compare_alt/hud_partner.jpg)
+
+### 🔍 Ближче: написи крупним планом
+
+![Пункти меню](screenshots/compare_alt/menu_zoom.jpg)
+
+![Заголовки й числа](screenshots/compare_alt/status_zoom.jpg)
+
+![Вкладки предметів](screenshots/compare_alt/items_zoom.jpg)
+
+![Слоти оснащення](screenshots/compare_alt/equipment_zoom.jpg)
+
+![Навичка та її рівень](screenshots/compare_alt/skills_zoom.jpg)
+
+![Основні навички](screenshots/compare_alt/friends_zoom.jpg)
+
+![Розподіл сили](screenshots/compare_alt/floor_zoom.jpg)
+
+### Кадри з гри
 
 | | |
 |:-:|:-:|
@@ -180,10 +225,6 @@
 | ![Діалог](screenshots/dialog.jpg) | ![Бій](screenshots/battle.jpg) |
 | ![Головне меню](screenshots/main_menu.jpg) | ![Предмети](screenshots/inventory.jpg) |
 | ![Оснащення](screenshots/equipment.jpg) | ![Дерево навичок](screenshots/skills.jpg) |
-
-<details>
-<summary><b>Ще кадри: друзі, поверх, налаштування, палітра</b></summary>
-<br>
 
 | | |
 |:-:|:-:|
@@ -227,13 +268,13 @@
 | `data/` | тексти перекладу, патчі для текстур і субтитрів |
 | `font/` | шрифт Exo 2 з ліцензією |
 | `screenshots/` | картинки для цієї сторінки |
-| `SAOHF_UA_Localization_v1.1.1.exe` | готовий інсталятор |
+| `SAOHF_UA_Localization_v1.1.2.exe` | готовий інсталятор |
 
 Файлів самої гри тут немає: інсталятор збирає все з вашої копії.
 
 ## ⚖️ Права
 
-Це безкоштовний фанатський переклад, не пов'язаний з розробниками гри. Sword Art Online Re: Hollow Fragment та всі матеріали з неї належать їхнім правовласникам. Шрифт Exo 2 поширюється за ліцензією SIL OFL 1.1. Детальніше в [LICENSE.txt](LICENSE.txt).
+Це безкоштовний фанатський переклад, не пов'язаний з розробниками гри. Sword Art Online Re: Hollow Fragment та всі матеріали з неї належать їхнім правовласникам. Шрифти Exo 2 і Roboto Condensed поширюються за ліцензією SIL OFL 1.1. Детальніше в [LICENSE.txt](LICENSE.txt).
 
 ---
 

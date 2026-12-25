@@ -11,8 +11,9 @@
 Він надається "як є", без жодних гарантій. Автор не відповідає за можливі
 проблеми через його використання.
 
-Шрифт Exo 2 поширюється за ліцензією SIL Open Font License 1.1, повний
-текст у файлі font/OFL.txt.
+Шрифти Exo 2 і Roboto Condensed поширюються за ліцензією SIL Open Font
+License 1.1, повні тексти у файлах font/OFL.txt та
+font/OFL-RobotoCondensed.txt.
 
 До інсталятора входить Python 3.8 (Python Software Foundation License,
 https://docs.python.org/3.8/license.html).

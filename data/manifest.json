@@ -1,14 +1,14 @@
 {
   "schema": "sahf-ua-manifest/v1",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "msg": {
     "rel": "usa/common/msg/localize_msg.dat",
     "overrides": "msg_overrides.jsonl",
     "overrides_count": 27074,
     "expected_orig_sha256": "b6f44eb87cd2f93f2708f273c61277c9cf1434a328e254e993f6f67f3da2e730",
     "expected_orig_size": 1164532,
-    "expected_new_sha256": "95d0d023b522e0668a468d4cbced093ea3595dd61ec8f97459088f8b71883ae4",
-    "expected_new_size": 1664484
+    "expected_new_sha256": "782955a1fc28b8c070a0826795ad1ab4349fbe8929dfe482c5d8a21397c2d80b",
+    "expected_new_size": 1664512
   },
   "scripts": {
     "rel_dir": "usa/common/script/script",
@@ -18,7 +18,7 @@
     "expected_count": 3799,
     "expected_count_with_def": 3800,
     "expected_orig_aggregate": "9d3a9f7d7743b3255ee65730ff0da15d1451b2fbc952f749af1e131d570ccf5f",
-    "expected_new_aggregate": "c1a04065bcf5fd55e84c4787c499e6cba4f966846d28852c0d99f08530d28449",
+    "expected_new_aggregate": "66d5e320849fa33fbec6f317879ab86b0f9118199f7d2306815ad4367ebf4b21",
     "def_overrides": "def_overrides.json",
     "expected_def_orig_sha256": "93a4d34a6674044d1866b9aa66ef162a0c13bc3b6e5dbd3a015095956072a882",
     "expected_def_new_sha256": "5ba3c28066c4739c7badd864fc171826931f5e05ec76002b6a7f510610c026d1"
@@ -40,7 +40,7 @@
     "dir": "ui_deltas",
     "count": 30,
     "msg_overrides": "msg_modern.jsonl",
-    "expected_msg_sha256": "7d2df5efe949ce0410b12641fa6f35a36c52b3e769b850b15a1d617ef9abdf00"
+    "expected_msg_sha256": "aaa38c5659759a593589d76594de591440a948cff1b1af162fbafb9536dee22d"
   },
   "movies": {
     "manifest": "movies_manifest.json",
@@ -50,6 +50,22 @@
   "ui_classic": {
     "manifest": "ui_classic_manifest.json",
     "dir": "ui_deltas_classic",
-    "count": 25
+    "count": 26,
+    "msg_overrides": "msg_classic.jsonl",
+    "expected_msg_sha256": "f5f716443f37ed446eebc8e4b45c5b2d4e937559b57a4cc8a11dc2681720291b",
+    "fonts": {
+      "font00_jpn.fgen.phyre": {
+        "pack": "font_pack_text.json",
+        "expected_new_sha256": "18b6869313a5be55cf0e9cd43559c8363157cf61966e8fa35b2f20cc7bb6e48d"
+      },
+      "font00_usa.fgen.phyre": {
+        "pack": "font_pack_text.json",
+        "expected_new_sha256": "18b6869313a5be55cf0e9cd43559c8363157cf61966e8fa35b2f20cc7bb6e48d"
+      },
+      "font01.fgen.phyre": {
+        "pack": "font_pack_narrow.json",
+        "expected_new_sha256": "ca379ce406b7ee19ae442cb30ce2ae1fe0c6090770fe89d5579815bba2a18592"
+      }
+    }
   }
 }
